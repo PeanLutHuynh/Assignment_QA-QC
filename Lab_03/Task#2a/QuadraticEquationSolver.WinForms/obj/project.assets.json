@@ -1,0 +1,105 @@
+{
+  "version": 3,
+  "targets": {
+    "net9.0-windows7.0": {
+      "QuadraticEquationSolver.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v9.0",
+        "compile": {
+          "bin/placeholder/QuadraticEquationSolver.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/QuadraticEquationSolver.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuadraticEquationSolver.Core/1.0.0": {
+      "type": "project",
+      "path": "../QuadraticEquationSolver.Core/QuadraticEquationSolver.Core.csproj",
+      "msbuildProject": "../QuadraticEquationSolver.Core/QuadraticEquationSolver.Core.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net9.0-windows7.0": [
+      "QuadraticEquationSolver.Core >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\metfc\\.nuget\\packages\\": {},
+    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Data\\QA & QC\\Lab_03\\Task#2a\\QuadraticEquationSolver.WinForms\\QuadraticEquationSolver.WinForms.csproj",
+      "projectName": "QuadraticEquationSolver.WinForms",
+      "projectPath": "C:\\Data\\QA & QC\\Lab_03\\Task#2a\\QuadraticEquationSolver.WinForms\\QuadraticEquationSolver.WinForms.csproj",
+      "packagesPath": "C:\\Users\\metfc\\.nuget\\packages\\",
+      "outputPath": "C:\\Data\\QA & QC\\Lab_03\\Task#2a\\QuadraticEquationSolver.WinForms\\obj\\",
+      "projectStyle": "PackageReference",
+      "fallbackFolders": [
+        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+      ],
+      "configFilePaths": [
+        "C:\\Users\\metfc\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net9.0-windows"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net9.0-windows7.0": {
+          "targetAlias": "net9.0-windows",
+          "projectReferences": {
+            "C:\\Data\\QA & QC\\Lab_03\\Task#2a\\QuadraticEquationSolver.Core\\QuadraticEquationSolver.Core.csproj": {
+              "projectPath": "C:\\Data\\QA & QC\\Lab_03\\Task#2a\\QuadraticEquationSolver.Core\\QuadraticEquationSolver.Core.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "9.0.200"
+    },
+    "frameworks": {
+      "net9.0-windows7.0": {
+        "targetAlias": "net9.0-windows",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          },
+          "Microsoft.WindowsDesktop.App.WindowsForms": {
+            "privateAssets": "none"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.204/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

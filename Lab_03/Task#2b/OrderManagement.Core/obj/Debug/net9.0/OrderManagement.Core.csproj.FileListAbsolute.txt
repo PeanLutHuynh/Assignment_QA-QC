@@ -1,0 +1,12 @@
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.csproj.AssemblyReference.cache
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.AssemblyInfoInputs.cache
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.AssemblyInfo.cs
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.csproj.CoreCompileInputs.cache
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\bin\Debug\net9.0\OrderManagement.Core.deps.json
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\bin\Debug\net9.0\OrderManagement.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\bin\Debug\net9.0\OrderManagement.Core.pdb
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\refint\OrderManagement.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\OrderManagement.Core.pdb
+C:\Data\QA & QC\Lab_03\Task#2b\OrderManagement.Core\obj\Debug\net9.0\ref\OrderManagement.Core.dll

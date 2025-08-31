@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "QuadraticEquationSolver.WinForms/1.0.0": {
+        "dependencies": {
+          "QuadraticEquationSolver.Core": "1.0.0"
+        },
+        "runtime": {
+          "QuadraticEquationSolver.WinForms.dll": {}
+        }
+      },
+      "QuadraticEquationSolver.Core/1.0.0": {
+        "runtime": {
+          "QuadraticEquationSolver.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "QuadraticEquationSolver.WinForms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "QuadraticEquationSolver.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

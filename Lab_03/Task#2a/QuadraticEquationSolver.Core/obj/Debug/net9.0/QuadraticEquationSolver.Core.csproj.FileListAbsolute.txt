@@ -1,0 +1,11 @@
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\bin\Debug\net9.0\QuadraticEquationSolver.Core.deps.json
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\bin\Debug\net9.0\QuadraticEquationSolver.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\bin\Debug\net9.0\QuadraticEquationSolver.Core.pdb
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.AssemblyInfoInputs.cache
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.AssemblyInfo.cs
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.csproj.CoreCompileInputs.cache
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\refint\QuadraticEquationSolver.Core.dll
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\QuadraticEquationSolver.Core.pdb
+C:\Data\QA & QC\Lab_03\Task#2a\QuadraticEquationSolver.Core\obj\Debug\net9.0\ref\QuadraticEquationSolver.Core.dll
